@@ -56,5 +56,5 @@ This file tracks my progress through the multi-course **Cloud Technology Consult
 
 - Finish **"Introduction to Information Technology and AWS Cloud"**.
 - Start applying concepts in hands-on labs and documenting them in:
-  - `/labs` – for practical exercises
-  - `/runbooks` – for support-style troubleshooting guides
+  - [labs/](../labs/) – for practical exercises
+  - [runbooks/](../runbooks/) – for support-style troubleshooting guides

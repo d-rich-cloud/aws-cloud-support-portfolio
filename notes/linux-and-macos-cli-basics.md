@@ -21,3 +21,6 @@ On Linux servers, you usually connect via SSH and then get a similar shell.
 
 ```bash
 pwd
+```
+
+This note is still in progress. It currently stops at `pwd`.
