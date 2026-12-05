@@ -51,7 +51,7 @@ When something breaks, support needs to understand:
   - The network needs proper routing (e.g., Internet Gateway, route tables).
   - The instance may need a **public IP** if accessed from the internet.
 
-This is directly related to common support issues like **“I can’t SSH into my instance”**, which I documented in my `/runbooks/ec2-connection-troubleshooting.md` file.
+This is directly related to common support issues like **“I can’t SSH into my instance”**, which I documented in [runbooks/ec2-connection-troubleshooting.md](../runbooks/ec2-connection-troubleshooting.md).
 
 ---
 

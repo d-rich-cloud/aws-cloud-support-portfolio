@@ -20,12 +20,14 @@ While this is a consultant-focused program, many of the skills map directly to A
 
 ## Structure of This Folder
 
-As I complete the courses, I will add:
+Notes in this folder now:
 
-- `course-1-notes.md` – Core cloud concepts and terminology
-- `course-2-notes.md` – Cloud architecture and services
-- `course-3-notes.md` – Security, governance, and compliance basics
-- `course-4-notes.md` – Hands-on labs and mini-projects
-- `reflections.md` – What I learned and how it applies to real-world support work
+- [progress.md](progress.md) – Certificate progress and reflections
+- [aws-cloud-careers-overview.md](aws-cloud-careers-overview.md) – AWS career paths and where cloud support fits
+- [course-1-notes.md](course-1-notes.md) – Cloud fundamentals: service and deployment models
+- [course-2-intro-it-and-aws-notes.md](course-2-intro-it-and-aws-notes.md) – Introduction to Information Technology and AWS Cloud (in progress)
+- [aws-core-services-overview.md](aws-core-services-overview.md) – Support-focused view of EC2, S3, IAM, and CloudWatch
+
+Later courses are not written up yet. When I get there, I plan to add notes on security, governance, and compliance, plus a reflections file. Hands-on work lives in [labs/](../labs/), and troubleshooting guides live in [runbooks/](../runbooks/). Study cheat sheets live in [notes/](../notes/).
 
 *Created by d-rich-cloud as part of my transition into AWS Cloud Support.*
