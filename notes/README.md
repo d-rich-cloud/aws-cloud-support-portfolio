@@ -5,7 +5,7 @@ Study notes and cheat sheets for AWS cloud support, the command line, JSON, and 
 ## In this folder
 
 - [linux-and-macos-cli-basics.md](linux-and-macos-cli-basics.md) — Terminal basics for Linux and macOS (in progress; from this portfolio)
-- [aws-cli-commands.md](aws-cli-commands.md) — A short AWS CLI fragment from [cloud-support-labs](https://github.com/d-rich-cloud/cloud-support-labs)
+- [aws-cli-commands.md](aws-cli-commands.md) — A short AWS CLI fragment from cloud-support-labs (an earlier repository, not publicly available)
 - [json-as-guide.md](json-as-guide.md) — Reading and lightly editing JSON, including a sample IAM policy
 - [python-aws-support.md](python-aws-support.md) — Beginner Python and boto3 notes aimed at support tasks
 - [zsh-macos-notes.md](zsh-macos-notes.md) — zsh command cheat sheet for macOS

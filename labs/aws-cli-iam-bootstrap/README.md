@@ -35,4 +35,4 @@ sudo ./aws/install
 
 ---
 
-Folded in from [d-rich-cloud/was-cli-iam-boostrap](https://github.com/d-rich-cloud/was-cli-iam-boostrap). This folder is named `aws-cli-iam-bootstrap` to correct that repository's spelling. The source README ended inside the install code block; the fence is closed here and no further commands were added.
+Folded in from d-rich-cloud/was-cli-iam-boostrap (an earlier repository, not publicly available). This folder is named `aws-cli-iam-bootstrap` to correct that repository's spelling. The source README ended inside the install code block; the fence is closed here and no further commands were added.

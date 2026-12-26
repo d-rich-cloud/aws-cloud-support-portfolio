@@ -218,4 +218,4 @@ If you can recognize objects {}, arrays [], read small policies/log entries, and
 
 ---
 
-Folded in from [d-rich-cloud/cloud-support-labs](https://github.com/d-rich-cloud/cloud-support-labs) (`notes/json-as-guide.md`). The example bucket name `example-bucket` is a placeholder.
+Folded in from d-rich-cloud/cloud-support-labs (an earlier repository, not publicly available) (`notes/json-as-guide.md`). The example bucket name `example-bucket` is a placeholder.

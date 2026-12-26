@@ -1,0 +1,8 @@
+2026-01-15 08:12:03 INFO  Service started
+2026-01-15 08:12:45 INFO  Health check passed
+2026-01-15 08:14:10 ERROR Connection timed out while reaching the database
+2026-01-15 08:14:12 WARN  Retrying connection (attempt 1 of 3)
+2026-01-15 08:14:20 ERROR Login failed for user app_service
+2026-01-15 08:15:02 INFO  Connection restored
+2026-01-15 08:20:37 FAILED Backup job did not complete
+2026-01-15 08:21:00 INFO  Service stopped

@@ -101,5 +101,5 @@ Troubleshooting Tips
 
 ---
 
-Folded in from [d-rich-cloud/cloud-support-labs](https://github.com/d-rich-cloud/cloud-support-labs) (`notes/python-aws-support.md`). `os.getenv("AWS_KEY")` is a placeholder for reading a credential from the environment. No key value belongs in this file.
+Folded in from d-rich-cloud/cloud-support-labs (an earlier repository, not publicly available) (`notes/python-aws-support.md`). `os.getenv("AWS_KEY")` is a placeholder for reading a credential from the environment. No key value belongs in this file.
 

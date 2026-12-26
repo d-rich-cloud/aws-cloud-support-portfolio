@@ -21,4 +21,4 @@ aws ec2 describe-instances --region us-east-1
 
 ---
 
-Folded in from [d-rich-cloud/cloud-support-labs](https://github.com/d-rich-cloud/cloud-support-labs) (`notes/was-cli-commandsd.md`). The original note was an incomplete fragment; the commands above are the ones it contained, with the code fence closed so the page renders.
+Folded in from d-rich-cloud/cloud-support-labs (an earlier repository, not publicly available) (`notes/was-cli-commandsd.md`). The original note was an incomplete fragment; the commands above are the ones it contained, with the code fence closed so the page renders.

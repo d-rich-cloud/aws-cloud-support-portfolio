@@ -53,13 +53,13 @@ This repository includes my notes, lab summaries, and troubleshooting-style docu
 
 These public repositories were read in order to fold useful notes into this one. They were not modified.
 
-- [d-rich-cloud/aws-cloud-learning](https://github.com/d-rich-cloud/aws-cloud-learning) — A learning-focus README only (AWS fundamentals, Linux, the CLI, and incident-style troubleshooting). That repository had no other files. The same focus is how this portfolio is organized: [notes/](notes/), [runbooks/](runbooks/), and [labs/](labs/).
-- [d-rich-cloud/cloud-support-labs](https://github.com/d-rich-cloud/cloud-support-labs) — Cheat sheets, now under [notes/](notes/):
+- d-rich-cloud/aws-cloud-learning (an earlier repository, not publicly available) — A learning-focus README only (AWS fundamentals, Linux, the CLI, and incident-style troubleshooting). That repository had no other files. The same focus is how this portfolio is organized: [notes/](notes/), [runbooks/](runbooks/), and [labs/](labs/).
+- d-rich-cloud/cloud-support-labs (an earlier repository, not publicly available) — Cheat sheets, now under [notes/](notes/):
   - [notes/json-as-guide.md](notes/json-as-guide.md) (source: `notes/json-as-guide.md`)
   - [notes/python-aws-support.md](notes/python-aws-support.md) (source: `notes/python-aws-support.md`)
   - [notes/aws-cli-commands.md](notes/aws-cli-commands.md) (source: `notes/was-cli-commandsd.md`; the original snippet was incomplete, and the commands are unchanged)
   - [notes/zsh-macos-notes.md](notes/zsh-macos-notes.md) (source: `notes/zsh-macos-notes.md`)
-- [d-rich-cloud/was-cli-iam-boostrap](https://github.com/d-rich-cloud/was-cli-iam-boostrap) — IAM and CLI bootstrap write-up, now in [labs/aws-cli-iam-bootstrap/](labs/aws-cli-iam-bootstrap/). The folder name corrects the source repository's spelling. The lesson about rotating access keys after an accidental exposure is kept. This copy has no access key, secret key, or account ID.
+- d-rich-cloud/was-cli-iam-boostrap (an earlier repository, not publicly available) — IAM and CLI bootstrap write-up, now in [labs/aws-cli-iam-bootstrap/](labs/aws-cli-iam-bootstrap/). The folder name corrects the source repository's spelling. The lesson about rotating access keys after an accidental exposure is kept. This copy has no access key, secret key, or account ID.
 
 ## License
 

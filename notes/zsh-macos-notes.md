@@ -239,4 +239,4 @@ zsh-Specific Niceties
 
 ---
 
-Folded in from [d-rich-cloud/cloud-support-labs](https://github.com/d-rich-cloud/cloud-support-labs) (`notes/zsh-macos-notes.md`).
+Folded in from d-rich-cloud/cloud-support-labs (an earlier repository, not publicly available) (`notes/zsh-macos-notes.md`).
